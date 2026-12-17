@@ -2,6 +2,8 @@
 
 An automated, low-cost benchtop V-I curve tracer built with an **ESP32**, an **LM358** analog front-end, and a **Python** host pipeline. It sweeps voltage across a Device Under Test (DUT), auto-switches shunt ranges for low-value resistors, classifies components automatically, and logs all curves to Excel and Matplotlib plots.
 
+![Breadboard Hardware Setup](hardware/setup_top.jpg)
+
 ---
 
 ## Key Features
@@ -24,6 +26,10 @@ An automated, low-cost benchtop V-I curve tracer built with an **ESP32**, an **L
 | `GPIO26` | Digital Output | `2N2222A` NPN base to toggle parallel `1.48 kΩ` LOW-R shunt |
 | `GPIO2` | Status LED | On-board LED indicator during active sweep |
 
+| Angled View (Left) | Angled View (Right) |
+| :---: | :---: |
+| ![Left View](hardware/setup_left.jpg) | ![Right View](hardware/setup_right.jpg) |
+
 ---
 
 ## Validation Summary (23 Sweeps)
@@ -44,7 +50,7 @@ esp32-vi-curve-tracer/
 │   ├── curve_tracer.py           # Host script: calibration, sweep, classification, plotting
 │   ├── calib.json                # Measured 2-channel linear ADC calibration coefficients
 │   └── requirements.txt          # Python dependencies
-├── hardware/                     # KiCad schematics, PCB files, and breadboard photos
+├── hardware/                     # Breadboard setup photos (and KiCad files)
 └── results/
     ├── curve_tracer.xlsx         # 23-sweep summary log and raw V-I data tabs
     ├── Curve_Tracer_Graphs.pdf   # Compiled PDF of all 23 V-I characteristic curves
