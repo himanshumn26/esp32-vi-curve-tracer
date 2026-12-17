@@ -27,6 +27,8 @@ An automated, low-cost benchtop V-I curve tracer built with an **ESP32**, an **L
 | `GPIO26` | Digital Output | `2N2222A` (`Q1`) base via `1 kΩ` (`R10`) to toggle parallel `1.48 kΩ` (`R11`) LOW-R shunt |
 | `GPIO2` | Status LED | On-board LED indicator during active sweep |
 
+![Circuit Schematic](hardware/schematic.jpg)
+
 | Angled View (Left) | Angled View (Right) |
 | :---: | :---: |
 | ![Left View](hardware/setup_left.jpg) | ![Right View](hardware/setup_right.jpg) |
